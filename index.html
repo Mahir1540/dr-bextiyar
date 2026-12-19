@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Bəxtiyar Hüseynov — Smile Designer | Super Dent Klinikası</title>
+<meta name="description" content="Zirkon dişlər cəmi 100 AZN. Dr. Bəxtiyar Hüseynov — gülüş dizaynı, zirkon və metal-keramika taclar, diş daşı təmizlənməsi. Super Dent Klinikası, Bakı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a1a3d; --navy-2:#102a5c; --blue:#1e4fd8; --blue-soft:#e9effd;
+  --gold:#d6a84c; --gold-2:#f3d48a; --ink:#0f172a; --muted:#5b6478;
+  --bg:#f7f8fc; --card:#fff; --line:#e4e8f2; --radius:22px;
+  --shadow:0 20px 50px -20px rgba(10,26,61,.25);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:500}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+h2.title{font-size:clamp(30px,4.2vw,48px);line-height:1.1;letter-spacing:-.02em;margin:14px 0 16px;font-weight:800}
+.lead{color:var(--muted);font-size:17px;max-width:620px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy);box-shadow:0 12px 30px -10px rgba(214,168,76,.7)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 12px 30px -10px rgba(30,79,216,.7)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.btn-wa{background:#25d366;color:#fff;box-shadow:0 12px 30px -10px rgba(37,211,102,.7)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* NAV */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,padding .3s;padding:18px 0}
+header.scrolled{background:rgba(10,26,61,.92);backdrop-filter:blur(14px);box-shadow:0 10px 30px -15px rgba(0,0,0,.5);padding:10px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo-mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--blue),#4d7cff);display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(30,79,216,.9)}
+.logo-mark svg{width:26px;height:26px}
+.logo b{display:block;font-size:16px;line-height:1.1}
+.logo small{font-size:12px;opacity:.7;letter-spacing:.08em}
+.menu{display:flex;gap:28px;color:rgba(255,255,255,.85);font-weight:600;font-size:15px}
+.menu a:hover{color:var(--gold-2)}
+.nav .btn{padding:12px 20px;font-size:15px}
+@media(max-width:900px){.menu{display:none}.nav .btn span{display:none}.nav .btn{padding:12px}}
+
+/* HERO */
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% 10%,#1d3f8f 0%,transparent 60%),radial-gradient(800px 500px at 0% 100%,#132f6b 0%,transparent 60%),var(--navy);color:#fff;padding:150px 0 110px;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 -1px 0;height:90px;background:var(--bg);clip-path:ellipse(75% 100% at 50% 100%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative;z-index:2}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:8px 16px 8px 8px;border-radius:999px;font-size:14px;font-weight:600}
+.pill i{font-style:normal;background:var(--gold);color:var(--navy);padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800}
+.hero h1{font-size:clamp(40px,6vw,74px);line-height:1.02;letter-spacing:-.03em;margin:26px 0 22px;font-weight:800}
+.hero h1 .serif{color:var(--gold-2);font-weight:600}
+.hero p.sub{font-size:19px;color:rgba(255,255,255,.78);max-width:540px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-trust{display:flex;flex-wrap:wrap;gap:26px;margin-top:44px;color:rgba(255,255,255,.8);font-size:14px;font-weight:600}
+.hero-trust span{display:flex;align-items:center;gap:8px}
+.hero-trust svg{width:20px;height:20px;color:var(--gold-2)}
+.hero-photo{position:relative}
+.hero-photo .frame{border-radius:32px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.12);transform:rotate(1.5deg)}
+.hero-photo .frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.float-card{position:absolute;background:#fff;color:var(--ink);border-radius:20px;padding:16px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:14px;animation:float 5s ease-in-out infinite}
+.float-card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
+.float-card b{display:block;font-size:20px;line-height:1.1}
+.float-card small{color:var(--muted);font-size:13px;font-weight:600}
+.fc-1{left:-40px;bottom:60px}
+.fc-1 .ic{background:linear-gradient(135deg,var(--gold-2),var(--gold))}
+.fc-2{right:-24px;top:40px;animation-delay:-2.5s}
+.fc-2 .ic{background:var(--blue-soft);color:var(--blue)}
+s.old{color:#9aa3b5;font-size:14px;font-weight:600;margin-left:6px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(max-width:900px){
+  .hero{padding:120px 0 90px}
+  .hero-grid{grid-template-columns:1fr;gap:50px}
+  .hero-photo{max-width:420px;margin:0 auto}
+  .fc-1{left:-10px}.fc-2{right:-10px}
+}
+
+/* OFFER STRIP */
+.offer{margin-top:-40px;position:relative;z-index:5}
+.offer-box{background:linear-gradient(120deg,var(--blue),#3a6bff);color:#fff;border-radius:26px;padding:28px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:0 30px 60px -25px rgba(30,79,216,.8);flex-wrap:wrap}
+.offer-box h3{font-size:22px;font-weight:800}
+.offer-box p{opacity:.85;font-size:15px}
+.timer{display:flex;gap:10px}
+.timer div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:8px 12px;text-align:center;min-width:62px}
+.timer b{font-size:24px;display:block;line-height:1.1}
+.timer small{font-size:11px;opacity:.8;text-transform:uppercase;letter-spacing:.08em}
+
+section{padding:110px 0}
+@media(max-width:700px){section{padding:80px 0}}
+
+/* RESULTS */
+.results-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.ba-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+@media(max-width:800px){.ba-grid{grid-template-columns:1fr}}
+.ba{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.ba-stage{position:relative;aspect-ratio:4/3;overflow:hidden;cursor:ew-resize;user-select:none;touch-action:pan-y;background:#111}
+.ba-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba-stage .before{clip-path:inset(0 50% 0 0)}
+.ba-handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 12px rgba(0,0,0,.4)}
+.ba-handle::after{content:"";position:absolute;top:50%;left:50%;width:50px;height:50px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e4fd8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/24px no-repeat;transform:translate(-50%,-50%);box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.tag{position:absolute;top:16px;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.04em;backdrop-filter:blur(6px)}
+.tag-b{left:16px;background:rgba(10,26,61,.75);color:#fff}
+.tag-a{right:16px;background:var(--gold);color:var(--navy)}
+.ba-info{padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ba-info b{font-size:17px}
+.ba-info small{color:var(--muted);font-size:14px;display:block}
+.chip{background:var(--blue-soft);color:var(--blue);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.feature-case{display:grid;grid-template-columns:1.2fr .8fr;gap:0;background:var(--navy);color:#fff;border-radius:var(--radius);overflow:hidden;margin-top:26px;box-shadow:var(--shadow)}
+.feature-case img{width:100%;height:100%;object-fit:cover}
+.feature-case .txt{padding:44px;display:flex;flex-direction:column;justify-content:center}
+.feature-case blockquote{font-family:'Playfair Display',serif;font-style:italic;font-size:28px;line-height:1.3;color:var(--gold-2);margin:16px 0}
+.feature-case p{color:rgba(255,255,255,.75)}
+@media(max-width:800px){.feature-case{grid-template-columns:1fr}.feature-case .txt{padding:30px}}
+.smiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.smiles figure{border-radius:18px;overflow:hidden;aspect-ratio:1;position:relative;box-shadow:var(--shadow)}
+.smiles img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.smiles figure:hover img{transform:scale(1.06)}
+.smiles figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--navy);font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+@media(max-width:800px){.smiles{grid-template-columns:repeat(2,1fr)}}
+
+/* PRICES */
+.prices{background:#fff}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+@media(max-width:900px){.price-grid{grid-template-columns:1fr}}
+.price{border:1px solid var(--line);border-radius:26px;padding:34px 30px;position:relative;background:var(--card);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
+.price:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.price.best{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border:0;box-shadow:0 30px 60px -25px rgba(10,26,61,.8)}
+.ribbon{position:absolute;top:-14px;left:30px;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy);font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.price .ico{width:56px;height:56px;border-radius:18px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;margin-bottom:22px}
+.price.best .ico{background:rgba(255,255,255,.1);color:var(--gold-2)}
+.price .ico svg{width:28px;height:28px}
+.price h3{font-size:22px;margin-bottom:6px}
+.price .desc{color:var(--muted);font-size:15px;min-height:48px}
+.price.best .desc{color:rgba(255,255,255,.7)}
+.amount{display:flex;align-items:baseline;gap:10px;margin:24px 0 6px}
+.amount b{font-size:56px;line-height:1;letter-spacing:-.03em}
+.amount span{font-weight:800;font-size:18px}
+.amount s{color:#9aa3b5;font-weight:700;font-size:20px}
+.price.best .amount b{color:var(--gold-2)}
+.save{font-size:13px;font-weight:700;color:#14a44d}
+.price.best .save{color:#5ee08f}
+.price ul{list-style:none;margin:24px 0 30px;display:grid;gap:12px;font-size:15px}
+.price li{display:flex;gap:10px;align-items:flex-start}
+.price li svg{width:20px;height:20px;flex:none;color:var(--blue);margin-top:2px}
+.price.best li svg{color:var(--gold-2)}
+.price .btn{margin-top:auto;width:100%}
+.note{text-align:center;color:var(--muted);font-size:14px;margin-top:28px}
+.more-services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.ms{background:var(--bg);border-radius:18px;padding:20px;display:flex;gap:14px;align-items:center;font-weight:700;font-size:15px}
+.ms svg{width:26px;height:26px;color:var(--blue);flex:none}
+@media(max-width:900px){.more-services{grid-template-columns:repeat(2,1fr)}}
+
+/* DOCTOR */
+.doc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.doc-photos{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.doc-photos figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.doc-photos figure img{width:100%;height:100%;object-fit:cover}
+.doc-photos .p1{grid-row:span 2;aspect-ratio:3/5}
+.doc-photos .p2,.doc-photos .p3{aspect-ratio:3/4}
+.sign{font-family:'Playfair Display',serif;font-style:italic;font-size:34px;color:var(--navy);margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:center}
+.fact svg{width:30px;height:30px;color:var(--gold);flex:none}
+.fact b{display:block;font-size:15px}
+.fact small{color:var(--muted);font-size:13px}
+@media(max-width:900px){.doc-grid{grid-template-columns:1fr;gap:50px}.facts{grid-template-columns:1fr}}
+
+/* WHY */
+.why{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(30,79,216,.35),transparent 70%);top:-200px;right:-200px}
+.why .lead{color:rgba(255,255,255,.7)}
+.why .eyebrow{color:var(--gold-2)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:54px;position:relative}
+.why-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:30px 26px;transition:background .3s,transform .3s}
+.why-card:hover{background:rgba(255,255,255,.09);transform:translateY(-4px)}
+.why-card .n{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy);display:grid;place-items:center;margin-bottom:20px}
+.why-card .n svg{width:28px;height:28px}
+.why-card h4{font-size:19px;margin-bottom:8px}
+.why-card p{color:rgba(255,255,255,.68);font-size:15px}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.why-grid{grid-template-columns:1fr}}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:54px;counter-reset:s}
+.step{position:relative;padding-top:78px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:'Playfair Display',serif;font-style:italic;font-size:64px;color:var(--blue);opacity:.22;line-height:1;position:absolute;top:0;left:-2px}
+.step h4{font-size:19px;margin:18px 0 8px;position:relative}
+.step p{color:var(--muted);font-size:15px}
+.step .bar{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--blue),#6f95ff);width:48px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+
+/* CREDIT */
+.credit{background:linear-gradient(120deg,#fff7e6,#fff);border:1px solid #f3e2b8;border-radius:30px;padding:50px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.credit h3{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:10px 0 12px}
+.credit .eyebrow{color:#b5832a}
+.credit-icon{display:none;justify-self:center;width:180px;height:180px;border-radius:50%;background:linear-gradient(135deg,var(--gold-2),var(--gold));display:grid;place-items:center;box-shadow:0 30px 60px -20px rgba(214,168,76,.8)}
+.credit-icon svg{width:80px;height:80px;color:var(--navy)}
+@media(max-width:800px){.credit{grid-template-columns:1fr;padding:34px}.credit-icon{display:none}}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin-bottom:14px;transition:box-shadow .3s}
+details[open]{box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--blue);font-weight:500;transition:transform .3s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;font-size:15px}
+@media(max-width:900px){.faq-grid{grid-template-columns:1fr;gap:30px}}
+
+/* BOOK */
+.book{background:var(--navy);color:#fff;border-radius:34px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.book-left{padding:56px;background:radial-gradient(600px 400px at 0 0,#1d3f8f,transparent 70%)}
+.book-left .eyebrow{color:var(--gold-2)}
+.book-left .lead{color:rgba(255,255,255,.72)}
+.contact-list{display:grid;gap:18px;margin-top:34px}
+.contact-list a,.contact-list div{display:flex;gap:16px;align-items:center}
+.contact-list .ci{width:50px;height:50px;border-radius:16px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
+.contact-list .ci svg{width:22px;height:22px;color:var(--gold-2)}
+.contact-list small{display:block;opacity:.6;font-size:13px}
+.contact-list b{font-size:17px}
+form{background:#fff;color:var(--ink);padding:50px;display:grid;gap:16px;align-content:center}
+form h3{font-size:26px}
+form p{color:var(--muted);font-size:15px;margin-top:-8px}
+label{font-size:13px;font-weight:700;color:var(--muted);display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);transition:border .2s,background .2s;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+textarea{resize:vertical;min-height:90px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.book{grid-template-columns:1fr}.book-left,form{padding:34px 26px}.row2{grid-template-columns:1fr}}
+.map{margin-top:26px;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);height:360px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0}
+
+
+.lab{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:20px;align-items:stretch}
+.lab figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:3/4}
+.lab figure img{width:100%;height:100%;object-fit:cover}
+.lab .txt{background:var(--navy);color:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;justify-content:center}
+.lab .txt .lead{color:rgba(255,255,255,.72)}
+.lab .txt .eyebrow{color:var(--gold-2)}
+@media(max-width:900px){.lab{grid-template-columns:1fr 1fr}.lab .txt{grid-column:1/-1;order:-1}}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 26px}
+.tab{border:1.5px solid var(--line);background:#fff;padding:10px 18px;border-radius:999px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted);transition:.2s}
+.tab.on,.tab:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.gal{columns:3 260px;column-gap:18px}
+.gal figure{break-inside:avoid;margin-bottom:18px;border-radius:20px;overflow:hidden;position:relative;box-shadow:var(--shadow);background:#fff}
+.gal figure.hide{display:none}
+.gal img{width:100%}
+.gal figcaption{position:absolute;left:12px;top:12px;background:rgba(10,26,61,.82);color:#fff;font-size:12px;font-weight:800;padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:46px}
+.review{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;position:relative;box-shadow:var(--shadow)}
+.review::before{content:"\201C";position:absolute;top:-6px;right:24px;font-family:'Playfair Display',serif;font-size:120px;line-height:1;color:var(--gold);opacity:.35}
+.review .stars{color:var(--gold);letter-spacing:3px;font-size:18px}
+.review p{font-size:18px;margin:14px 0 18px;line-height:1.55}
+.review small{color:var(--muted);font-weight:700;display:flex;align-items:center;gap:8px}
+.review small svg{width:18px;height:18px;color:#25d366}
+.rev-photo{border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.rev-photo img{width:100%;height:100%;object-fit:cover}
+@media(max-width:800px){.reviews{grid-template-columns:1fr}}
+.ctable{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px;background:#fff;border-radius:16px;overflow:hidden}
+.ctable th{background:var(--navy);color:#fff;text-align:left;padding:12px 16px;font-size:13px;letter-spacing:.04em}
+.ctable td{padding:11px 16px;border-top:1px solid #f3e2b8}
+.ctable tr:nth-child(even) td{background:#fffaf0}
+.cfacts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.cfacts div{background:#fff;border:1px solid #f3e2b8;border-radius:14px;padding:14px 16px}
+.cfacts b{display:block;font-size:18px;color:var(--navy)}
+.cfacts small{color:var(--muted);font-size:13px;font-weight:600}
+.diploma{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);margin-top:26px;display:grid;grid-template-columns:.8fr 1.2fr;background:#fff;border:1px solid var(--line)}
+.diploma img{width:100%;height:100%;object-fit:cover;max-height:300px}
+.diploma div{padding:24px;display:flex;flex-direction:column;justify-content:center}
+.diploma b{font-size:18px}.diploma small{color:var(--muted)}
+footer{background:#06112b;color:rgba(255,255,255,.6);padding:40px 0 110px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}
+
+/* STICKY MOBILE BAR */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px;background:rgba(10,26,61,.95);backdrop-filter:blur(12px);padding:10px;border-radius:22px;box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
+.mbar .btn{flex:1;padding:14px 10px;font-size:15px}
+@media(max-width:700px){.mbar{display:flex}}
+.wa-float{position:fixed;right:24px;bottom:24px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 15px 35px -8px rgba(37,211,102,.8);animation:pulse 2.4s infinite}
+.wa-float svg{width:32px;height:32px;color:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@media(max-width:700px){.wa-float{display:none}}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.float-card,.wa-float{animation:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5C10.5 4 8.6 3.3 7 3.6 4.3 4.1 3 6.6 3.4 9.4c.3 2 1.3 3.2 1.7 5.1.5 2.3.6 6.3 2.4 6.3 1.9 0 1.7-4.6 3.1-5.6.8-.5 1.9-.5 2.8 0 1.4 1 1.2 5.6 3.1 5.6 1.8 0 1.9-4 2.4-6.3.4-1.9 1.4-3.1 1.7-5.1.4-2.8-.9-5.3-3.6-5.8-1.6-.3-3.5.4-5 1.9z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.2-.7.2-1.3.2-1.5-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.5.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="M8 12.5l2.7 2.7L16.5 9"/></symbol>
+  <symbol id="i-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21L8 9l4-6 4 6z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></symbol>
+  <symbol id="i-xray" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 9h10M7 12h10M7 15h10M12 6v12"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 1 9.5a7 7 0 0 1-9 8.5z"/><path d="M2 21c0-3 1.9-5.4 5-6"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="i-clean" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7M17 6l-9 9-3 1 1-3 9-9"/><path d="M3 21h8"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></symbol>
+</svg>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="logo">
+      <span class="logo-mark"><svg style="color:#fff"><use href="#i-tooth"/></svg></span>
+      <span><b>Dr. Bəxtiyar</b><small>SMILE DESIGNER</small></span>
+    </a>
+    <nav class="menu">
+      <a href="#neticeler">Nəticələr</a>
+      <a href="#qiymetler">Qiymətlər</a>
+      <a href="#isler">İşlər</a>
+      <a href="#hekim">Həkim</a>
+      <a href="#suallar">Suallar</a>
+      <a href="#elaqe">Əlaqə</a>
+    </nav>
+    <a class="btn btn-gold" href="tel:+994703389858"><svg><use href="#i-phone"/></svg><span>070 338 98 58</span></a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><i>-50%</i> Zirkon dişlərdə kampaniya davam edir</span>
+      <h1>Gülüşünüzə <span class="serif">dəyər</span> qatın.</h1>
+      <p class="sub">Dr. Bəxtiyar Hüseynov ilə təbii görünüşlü zirkon dişlər, metal-keramika və estetik bərpa. Super Dent Klinikasında, sərfəli qiymətə.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa" data-wa="Salam, Dr. Bəxtiyar! Zirkon dişlər üçün qəbula yazılmaq istəyirəm." href="#"><svg><use href="#i-wa"/></svg>WhatsApp ilə yazılın</a>
+        <a class="btn btn-ghost" href="#neticeler">Nəticələrə baxın</a>
+      </div>
+      <div class="hero-trust">
+        <span><svg><use href="#i-shield"/></svg>Keyfiyyətə zəmanət</span>
+        <span><svg><use href="#i-card"/></svg>Kredit imkanı</span>
+        <span><svg><use href="#i-grad"/></svg>Azərbaycan Tibb Universiteti</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="frame"><img src="img/doctor.jpg" alt="Dr. Bəxtiyar Hüseynov"></div>
+      <div class="float-card fc-1">
+        <span class="ic"><svg width="24" height="24" style="color:#0a1a3d"><use href="#i-tooth"/></svg></span>
+        <span><small>Zirkon tac</small><b>100 AZN<s class="old">200</s></b></span>
+      </div>
+      <div class="float-card fc-2">
+        <span class="ic"><svg width="24" height="24"><use href="#i-spark"/></svg></span>
+        <span><small>Effektsiz</small><b>100% təbii</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<div class="wrap offer reveal">
+  <div class="offer-box">
+    <div>
+      <h3>Kampaniya qiymətləri məhduddur</h3>
+      <p>Zirkon 100 AZN · Metal-keramika 80 AZN · Diş daşı təmizlənməsi 40 AZN</p>
+    </div>
+    <div class="timer" id="timer" aria-label="Ay sonuna qalan vaxt">
+      <div><b id="t-d">00</b><small>gün</small></div>
+      <div><b id="t-h">00</b><small>saat</small></div>
+      <div><b id="t-m">00</b><small>dəq</small></div>
+      <div><b id="t-s">00</b><small>san</small></div>
+    </div>
+    <a class="btn btn-gold" href="#qeydiyyat">Yerimi ayırın</a>
+  </div>
+</div>
+
+<!-- RESULTS -->
+<section id="neticeler">
+  <div class="wrap">
+    <div class="results-head reveal">
+      <div>
+        <span class="eyebrow">Real pasiyentlər</span>
+        <h2 class="title">Əvvəl və <span class="serif">sonra</span></h2>
+        <p class="lead">Heç bir filtr, heç bir effekt yoxdur. Xətti sürüşdürün və fərqi öz gözünüzlə görün.</p>
+      </div>
+      <a class="btn btn-blue" href="https://instagram.com/dr.bextiyarr" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>Daha çox işə baxın</a>
+    </div>
+
+    <div class="ba-grid">
+      <div class="ba reveal">
+        <div class="ba-stage">
+          <img src="img/case2_after.jpg" alt="Sonra">
+          <img class="before" src="img/case2_before.jpg" alt="Əvvəl">
+          <span class="tag tag-b">ƏVVƏL</span><span class="tag tag-a">SONRA</span>
+          <div class="ba-handle"></div>
+        </div>
+        <div class="ba-info"><div><b>Ön dişlərin tam bərpası</b><small>Zirkon taclar ilə yeni gülüş</small></div><span class="chip">Zirkon</span></div>
+      </div>
+      <div class="ba reveal">
+        <div class="ba-stage">
+          <img src="img/case3_after.jpg" alt="Sonra">
+          <img class="before" src="img/case3_before.jpg" alt="Əvvəl">
+          <span class="tag tag-b">ƏVVƏL</span><span class="tag tag-a">SONRA</span>
+          <div class="ba-handle"></div>
+        </div>
+        <div class="ba-info"><div><b>Çatışmayan dişlər bərpa olundu</b><small>Estetik və funksional nəticə</small></div><span class="chip">Zirkon</span></div>
+      </div>
+      <div class="ba reveal">
+        <div class="ba-stage">
+          <img src="img/case5_after.jpg" alt="Sonra">
+          <img class="before" src="img/case5_before.jpg" alt="Əvvəl">
+          <span class="tag tag-b">ƏVVƏL</span><span class="tag tag-a">SONRA</span>
+          <div class="ba-handle"></div>
+        </div>
+        <div class="ba-info"><div><b>Sarı dişlərdən ağ gülüşə</b><small>Təbii rəng və forma</small></div><span class="chip">Gülüş dizaynı</span></div>
+      </div>
+      <div class="ba reveal">
+        <div class="ba-stage">
+          <img src="img/case4_after.jpg" alt="Sonra">
+          <img class="before" src="img/case4_before.jpg" alt="Əvvəl">
+          <span class="tag tag-b">ƏVVƏL</span><span class="tag tag-a">SONRA</span>
+          <div class="ba-handle"></div>
+        </div>
+        <div class="ba-info"><div><b>Tam çənə reabilitasiyası</b><small>Zədələnmiş dişlərin yenilənməsi</small></div><span class="chip">Zirkon</span></div>
+      </div>
+
+      <div class="ba reveal">
+        <div class="ba-stage">
+          <img src="img/case8_after.jpg" alt="Sonra">
+          <img class="before" src="img/case8_before.jpg" alt="Əvvəl">
+          <span class="tag tag-b">ƏVVƏL</span><span class="tag tag-a">SONRA</span>
+          <div class="ba-handle"></div>
+        </div>
+        <div class="ba-info"><div><b>Tamamilə yeni, təbii gülüş</b><small>Ön dişlərin hamısı zirkonla bərpa</small></div><span class="chip">Zirkon</span></div>
+      </div>
+      <div class="ba reveal">
+        <div class="ba-stage">
+          <img src="img/case9_after.jpg" alt="Sonra">
+          <img class="before" src="img/case9_before.jpg" alt="Əvvəl">
+          <span class="tag tag-b">ƏVVƏL</span><span class="tag tag-a">SONRA</span>
+          <div class="ba-handle"></div>
+        </div>
+        <div class="ba-info"><div><b>Hollywood smile</b><small>Aşınmış dişlərdən parlaq gülüşə</small></div><span class="chip">Hollywood</span></div>
+      </div>
+    </div>
+
+    <div class="feature-case reveal">
+      <img src="img/case1_ba.jpg" alt="Əvvəl və sonra: ön dişlərin bərpası">
+      <div class="txt">
+        <span class="eyebrow" style="color:var(--gold-2)">Gülüş dizaynı</span>
+        <blockquote>“Gözoxşayan təbəssüm, özünəinamın ən gözəl tamamlayıcısıdır.”</blockquote>
+        <p>Sınmış, rəngi dəyişmiş və metal tacla örtülmüş dişlər, bir neçə seansda vahid, ağ və təbii gülüşə çevrildi.</p>
+      </div>
+    </div>
+
+    <div class="smiles">
+      <figure class="reveal"><img src="img/s_emax.jpg" alt="Nəticə" loading="lazy"><figcaption>Zirkon E-max</figcaption></figure>
+      <figure class="reveal"><img src="img/s_holly.jpg" alt="Nəticə" loading="lazy"><figcaption>Hollywood smile</figcaption></figure>
+      <figure class="reveal"><img src="img/s_zirk.jpg" alt="Nəticə" loading="lazy"><figcaption>Zirkon</figcaption></figure>
+      <figure class="reveal"><img src="img/s_side.jpg" alt="Nəticə" loading="lazy"><figcaption>Zirkon</figcaption></figure>
+      <figure class="reveal"><img src="img/s_sonra.jpg" alt="Nəticə" loading="lazy"><figcaption>Gülüş dizaynı</figcaption></figure>
+      <figure class="reveal"><img src="img/s_nat.jpg" alt="Nəticə" loading="lazy"><figcaption>Təbii estetika</figcaption></figure>
+      <figure class="reveal"><img src="img/case6_after.jpg" alt="Nəticə" loading="lazy"><figcaption>Zirkon</figcaption></figure>
+      <figure class="reveal"><img src="img/case7_after.jpg" alt="Nəticə" loading="lazy"><figcaption>Gülüş dizaynı</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- LAB -->
+<section style="padding-top:0">
+  <div class="wrap lab">
+    <div class="txt reveal">
+      <span class="eyebrow">Fərdi hazırlanır</span>
+      <h2 class="title" style="font-size:clamp(28px,3vw,40px)">Hər tac sizin <span class="serif" style="color:var(--gold-2)">üzünüzə</span> görə</h2>
+      <p class="lead">Ağzınızdan alınan ölçü əsasında, model üzərində forma, uzunluq və rəng tək-tək işlənir. Yerləşdirməzdən əvvəl hər şey yoxlanılır.</p>
+    </div>
+    <figure class="reveal"><img src="img/lab1.jpg" alt="Model üzərində zirkon taclar" loading="lazy"></figure>
+    <figure class="reveal"><img src="img/lab2.jpg" alt="Tam çənə zirkon işi" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section style="padding-top:0" id="isler">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Digər işlər</span>
+      <h2 class="title">Təkcə zirkon deyil, <span class="serif">hər şey</span></h2>
+      <p class="lead">Estetik restavrasiya, kanal müalicəsi, professional gigiyena. Hamısı bir həkimin əlində.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-f="all">Hamısı</button>
+      <button class="tab" data-f="rest">Restavrasiya</button>
+      <button class="tab" data-f="hyg">Gigiyena</button>
+      <button class="tab" data-f="endo">Kanal müalicəsi</button>
+    </div>
+    <div class="gal">
+      <figure data-c="hyg"><img src="img/g_hyg1.jpg" alt="Professional gigiyena əvvəl və sonra" loading="lazy"><figcaption>Professional gigiyena</figcaption></figure>
+      <figure data-c="rest"><img src="img/g_rest2.jpg" alt="Kariyes müalicəsi əvvəl və sonra" loading="lazy"><figcaption>Estetik plomb</figcaption></figure>
+      <figure data-c="rest"><img src="img/g_rest1.jpg" alt="Diş boynu qüsurunun bərpası" loading="lazy"><figcaption>Estetik restavrasiya</figcaption></figure>
+      <figure data-c="hyg"><img src="img/g_hyg2.jpg" alt="Diş daşı və ləkələrin təmizlənməsi" loading="lazy"><figcaption>Ləkələrin təmizlənməsi</figcaption></figure>
+      <figure data-c="endo"><img src="img/g_endo.jpg" alt="Kanal müalicəsi rentgen" loading="lazy"><figcaption>Kanal müalicəsi</figcaption></figure>
+      <figure data-c="rest"><img src="img/g_rest3.jpg" alt="Estetik restavrasiya" loading="lazy"><figcaption>Estetik restavrasiya</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="prices" id="qiymetler">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <span class="eyebrow">Şəffaf qiymətlər</span>
+      <h2 class="title">Keyfiyyətli gülüş, <span class="serif">sərfəli</span> qiymətə</h2>
+      <p class="lead" style="margin:0 auto">Gizli ödəniş yoxdur. Hər şey əvvəlcədən aydın danışılır.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price reveal">
+        <span class="ico"><svg><use href="#i-xray"/></svg></span>
+        <h3>Metal-keramika</h3>
+        <p class="desc">Möhkəm, uzunömürlü və təbii görünüşlü tac.</p>
+        <div class="amount"><b>80</b><span>AZN</span></div>
+        <div class="save">Kampaniya qiyməti</div>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Yüksək keyfiyyətli metal-keramika</li>
+          <li><svg><use href="#i-check"/></svg>Rentgen daxildir</li>
+          <li><svg><use href="#i-check"/></svg>Müalicə daxildir</li>
+        </ul>
+        <a class="btn btn-blue" data-wa="Salam! Metal-keramika (80 AZN) kampaniyası barədə məlumat almaq istəyirəm." href="#">Yazılmaq</a>
+      </div>
+      <div class="price best reveal">
+        <span class="ribbon">Ən çox seçilən</span>
+        <span class="ico"><svg><use href="#i-gem"/></svg></span>
+        <h3>Zirkon dişlər</h3>
+        <p class="desc">Metalsız, işıq keçirən, ən təbii görünən premium tac.</p>
+        <div class="amount"><b>100</b><span>AZN</span><s>200</s></div>
+        <div class="save">100 AZN qənaət, -50%</div>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Təbii görünüş</li>
+          <li><svg><use href="#i-check"/></svg>Yüksək keyfiyyət</li>
+          <li><svg><use href="#i-check"/></svg>Uzunmüddətli dözümlülük</li>
+          <li><svg><use href="#i-check"/></svg>Metalsız, diş ətini qaraltmır</li>
+        </ul>
+        <a class="btn btn-gold" data-wa="Salam! Zirkon dişlər (100 AZN) kampaniyası üçün qəbula yazılmaq istəyirəm." href="#">Bu qiymətə yazılmaq</a>
+      </div>
+      <div class="price reveal">
+        <span class="ico"><svg><use href="#i-clean"/></svg></span>
+        <h3>Diş daşı təmizlənməsi</h3>
+        <p class="desc">Ultrasəslə peşəkar təmizlik, təmiz və sağlam diş əti.</p>
+        <div class="amount"><b>40</b><span>AZN</span><s>70</s></div>
+        <div class="save">30 AZN qənaət</div>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Diş daşı və ləkələrin təmizlənməsi</li>
+          <li><svg><use href="#i-check"/></svg>Diş əti qanamasının qarşısı</li>
+          <li><svg><use href="#i-check"/></svg>Təravətli nəfəs</li>
+        </ul>
+        <a class="btn btn-blue" data-wa="Salam! Diş daşı təmizlənməsi (40 AZN) üçün yazılmaq istəyirəm." href="#">Yazılmaq</a>
+      </div>
+    </div>
+    <div class="more-services reveal">
+      <div class="ms"><svg><use href="#i-gem"/></svg>Zirkon E-max</div>
+      <div class="ms"><svg><use href="#i-smile"/></svg>Hollywood smile</div>
+      <div class="ms"><svg><use href="#i-spark"/></svg>Estetik restavrasiya</div>
+      <div class="ms"><svg><use href="#i-tooth"/></svg>Kanal müalicəsi (endo)</div>
+      <div class="ms"><svg><use href="#i-shield"/></svg>Breket müalicəsi</div>
+      <div class="ms"><svg><use href="#i-clean"/></svg>Gigiyena və ağartma</div>
+      <div class="ms"><svg><use href="#i-xray"/></svg>Rentgen diaqnostika</div>
+      <div class="ms"><svg><use href="#i-leaf"/></svg>Diş çəkimi</div>
+    </div>
+    <p class="note">Qiymətlər bir diş/vahid üçündür. Kampaniya qiymətləri məhdud müddətlidir. Dəqiq plan müayinədən sonra müəyyənləşir.</p>
+  </div>
+</section>
+
+<!-- DOCTOR -->
+<section id="hekim">
+  <div class="wrap doc-grid">
+    <div class="doc-photos reveal">
+      <figure class="p1"><img src="img/doctor.jpg" alt="Dr. Bəxtiyar Hüseynov" style="object-position:center 20%"></figure>
+      <figure class="p2"><img src="img/clinic.jpg" alt="Dr. Bəxtiyar iş başında" loading="lazy"></figure>
+      <figure class="p3"><img src="img/tux.jpg" alt="Dr. Bəxtiyar Hüseynov" loading="lazy"></figure>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Həkiminizlə tanış olun</span>
+      <h2 class="title">Dr. Bəxtiyar <span class="serif">Hüseynov</span></h2>
+      <p class="lead">Smile designer, stomatoloq. Zirkon və E-max taclar, Hollywood smile, estetik restavrasiya, kanal müalicəsi və breket. Hər pasiyentin üz quruluşuna, dodaq xəttinə və dişlərinin rənginə uyğun, <b>təbii</b> görünən gülüş yaradır. Məqsəd “süni ağ” dişlər deyil, sizə yaraşan gülüşdür.</p>
+      <p class="lead" style="margin-top:14px">Müalicədən əvvəl hər şey açıq danışılır: nə ediləcək, neçə seans çəkəcək və nə qədər tutacaq. Sürpriz olmur.</p>
+      <div class="facts">
+        <div class="fact"><svg><use href="#i-grad"/></svg><div><b>Azərbaycan Tibb Universiteti</b><small>Stomatologiya ixtisası, diplomlu həkim</small></div></div>
+        <div class="fact"><svg><use href="#i-smile"/></svg><div><b>Smile designer</b><small>Estetik stomatologiya</small></div></div>
+        <div class="fact"><svg><use href="#i-pin"/></svg><div><b>Super Dent Klinikası</b><small>A. M. Şərifzadə 34/90A</small></div></div>
+        <div class="fact"><svg><use href="#i-ig"/></svg><div><b>@dr.bextiyarr</b><small>İşlərini hər gün paylaşır</small></div></div>
+      </div>
+      <div class="diploma">
+        <img src="img/diploma.jpg" alt="Azərbaycan Tibb Universiteti diplomu" loading="lazy">
+        <div><span class="eyebrow">Rəsmi təhsil</span><b style="margin-top:8px">Stomatologiya üzrə ali tibb təhsili</b><small>Azərbaycan Tibb Universiteti. Dövlət nümunəli diplom.</small></div>
+      </div>
+      <div class="sign">Sizin dişiniz, bizim işimiz.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Niyə bizi seçirlər</span>
+      <h2 class="title">Söz sizdən, <span class="serif" style="color:var(--gold-2)">iş bizdən</span></h2>
+      <p class="lead">Sərfəli qiymət keyfiyyətdən imtina demək deyil.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="n"><svg><use href="#i-leaf"/></svg></div><h4>Tam təbii görünüş</h4><p>Rəng və forma üzünüzə uyğun seçilir. Heç kim süni diş olduğunu anlamır.</p></div>
+      <div class="why-card reveal"><div class="n"><svg><use href="#i-gem"/></svg></div><h4>Premium material</h4><p>Metalsız zirkon: möhkəm, uzunömürlü və bədənə uyğundur.</p></div>
+      <div class="why-card reveal"><div class="n"><svg><use href="#i-shield"/></svg></div><h4>Keyfiyyətə zəmanət</h4><p>Görülən işin arxasında dayanırıq. Nəticədən razı qalmağınız əsasdır.</p></div>
+      <div class="why-card reveal"><div class="n"><svg><use href="#i-card"/></svg></div><h4>Kredit imkanı</h4><p>Yeni gülüşü indi edin, ödənişi isə hissə-hissə edin.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section>
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <span class="eyebrow">Necə işləyir</span>
+      <h2 class="title">Yeni gülüşə <span class="serif">4 addım</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="bar"></div><h4>Müraciət</h4><p>WhatsApp-a yazın və ya zəng edin, sizə uyğun vaxtı təyin edək.</p></div>
+      <div class="step reveal"><div class="bar"></div><h4>Müayinə və rentgen</h4><p>Dişlərinizin vəziyyəti dəqiq yoxlanılır, suallarınız cavablanır.</p></div>
+      <div class="step reveal"><div class="bar"></div><h4>Fərdi plan</h4><p>Rəng, forma və qiymət əvvəlcədən sizinlə razılaşdırılır.</p></div>
+      <div class="step reveal"><div class="bar"></div><h4>Yeni gülüş</h4><p>Taclar yerləşdirilir və siz güzgüdə yeni gülüşünüzü görürsünüz.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <span class="eyebrow">Pasiyentlər yazır</span>
+      <h2 class="title">“Diş həkimi <span class="serif">qorxum getdi</span>”</h2>
+      <p class="lead" style="margin:0 auto">Pasiyentlərin müalicədən sonra göndərdiyi real mesajlar.</p>
+    </div>
+    <div class="reviews">
+      <div class="review reveal"><div class="stars">★★★★★</div><p>“Halalı olsun, vallah diş həkimindən qorxum getdi. Nəsə olsa, artıq sizin yanınıza. Dəyər, vallah!”</p><small><svg><use href="#i-wa"/></svg>Pasiyent, WhatsApp mesajı</small></div>
+      <div class="review reveal"><div class="stars">★★★★★</div><p>“Dişimə bayıldılar, tam təbii! Əllərinizə sağlıq. 2 nəfərə nömrənizi verdim, gələcəklər.”</p><small><svg><use href="#i-wa"/></svg>Pasiyent, WhatsApp mesajı</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDIT -->
+<div class="wrap reveal">
+  <div class="credit">
+    <div>
+      <span class="eyebrow">Kredit imkanı</span>
+      <h3>Yalnız şəxsiyyət vəsiqəsi ilə, hissə-hissə ödəyin</h3>
+      <p class="lead">Adınıza gecikmə yoxdursa, kredit klinikada rəsmiləşdirilir. Zamin və arayış tələb olunmur.</p>
+      <div class="cfacts">
+        <div><b>100 – 15 000 AZN</b><small>Kredit məbləği</small></div>
+        <div><b>2 – 35 ay</b><small>Müddət</small></div>
+        <div><b>18 – 65 yaş</b><small>Azərbaycan vətəndaşları</small></div>
+        <div><b>Hər ayın 20-dək</b><small>Ödəniş, növbəti aydan</small></div>
+      </div>
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-blue" data-wa="Salam! Kredit imkanı barədə məlumat almaq istəyirəm." href="#"><svg><use href="#i-wa"/></svg>Kredit şərtlərini öyrənin</a>
+      </div>
+    </div>
+    <div>
+      <table class="ctable">
+        <thead><tr><th>Müddət</th><th>Komissiya (müştəri ödəyir)</th></tr></thead>
+        <tbody>
+          <tr><td>2 ay</td><td>3% – 4%</td></tr>
+          <tr><td>3 ay</td><td>4.5% – 5.5%</td></tr>
+          <tr><td>6 ay</td><td>7.5% – 8.5%</td></tr>
+          <tr><td>12 ay</td><td>14.5% – 15.5%</td></tr>
+          <tr><td>18 ay</td><td>22.5% – 24%</td></tr>
+          <tr><td>24 ay</td><td>29% – 30%</td></tr>
+          <tr><td>35 ay</td><td>43% – 46%</td></tr>
+        </tbody>
+      </table>
+      <p style="color:var(--muted);font-size:13px;margin-top:10px">Kapital Bank POS kredit sistemi vasitəsilə. Şərtlər bank tərəfindən dəyişə bilər.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section id="suallar">
+  <div class="wrap faq-grid">
+    <div class="reveal">
+      <span class="eyebrow">Suallar</span>
+      <h2 class="title">Tez-tez verilən <span class="serif">suallar</span></h2>
+      <p class="lead">Cavabını tapmadığınız sualı birbaşa həkimə yazın.</p>
+      <a class="btn btn-wa" style="margin-top:24px" data-wa="Salam, Dr. Bəxtiyar! Sualım var:" href="#"><svg><use href="#i-wa"/></svg>Həkimə sual verin</a>
+    </div>
+    <div class="reveal">
+      <details open><summary>Zirkon dişlər nədir və niyə seçilir?</summary><p>Zirkon, metal əsası olmayan, möhkəm və işığı təbii diş kimi keçirən materialdır. Ona görə də gülüş təbii görünür, diş ətinin kənarında qaralma olmur.</p></details>
+      <details><summary>100 AZN qiymətə nə daxildir?</summary><p>Kampaniya qiyməti bir zirkon tac üçündür. Sizə neçə tac lazım olduğu və ümumi plan ilkin müayinədə dəqiqləşdirilir. Heç bir gizli ödəniş yoxdur.</p></details>
+      <details><summary>Prosedur ağrılıdırmı?</summary><p>Bütün müdaxilələr yerli keyikləşdirmə ilə aparılır, ona görə proses rahat keçir.</p></details>
+      <details><summary>Neçə seansa hazır olur?</summary><p>Adətən bir neçə seans tələb olunur: müayinə, dişlərin hazırlanması, ölçü və tacların yerləşdirilməsi. Dəqiq müddəti həkim müayinədən sonra deyəcək.</p></details>
+      <details><summary>Zirkon dişlər nə qədər davam edir?</summary><p>Düzgün gigiyena və müntəzəm yoxlamalarla zirkon taclar uzun illər xidmət edir.</p></details>
+      <details><summary>Kreditlə ödəmək olar?</summary><p>Bəli. Yalnız şəxsiyyət vəsiqəsi ilə 2 aydan 35 aya qədər, 100–15 000 AZN məbləğində kredit rəsmiləşdirmək olar. Şərt: adınıza gecikmə olmamalıdır.</p></details>
+      <details><summary>Zirkon və E-max arasında fərq nədir?</summary><p>Hər ikisi metalsız, estetik materialdır. Zirkon daha möhkəmdir, E-max isə ön dişlərdə xüsusilə yüksək şəffaflıq verir. Hansının sizə uyğun olduğunu həkim müayinədə tövsiyə edəcək.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="elaqe" style="padding-top:0">
+  <div class="wrap">
+    <div class="book reveal" id="qeydiyyat">
+      <div class="book-left">
+        <span class="eyebrow">Qəbula yazılın</span>
+        <h2 class="title">Yeni gülüşünüz bir <span class="serif" style="color:var(--gold-2)">mesaj</span> uzaqlıqdadır</h2>
+        <p class="lead">Formu doldurun, mesajınız birbaşa WhatsApp-a gedəcək. Ən qısa zamanda cavab veririk.</p>
+        <div class="contact-list">
+          <a href="tel:+994703389858"><span class="ci"><svg><use href="#i-phone"/></svg></span><span><small>Telefon</small><b>070 338 98 58</b></span></a>
+          <a data-wa="Salam!" href="#"><span class="ci"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>+994 70 338 98 58</b></span></a>
+          <a href="https://maps.google.com/?q=Abbas+Mirz%C9%99+%C5%9E%C9%99rifzad%C9%99+34,+Bak%C4%B1" target="_blank" rel="noopener"><span class="ci"><svg><use href="#i-pin"/></svg></span><span><small>Ünvan</small><b>Abbas Mirzə Şərifzadə 34/90A<br>Super Dent Klinikası</b></span></a>
+          <a href="https://instagram.com/dr.bextiyarr" target="_blank" rel="noopener"><span class="ci"><svg><use href="#i-ig"/></svg></span><span><small>Instagram</small><b>@dr.bextiyarr</b></span></a>
+        </div>
+      </div>
+      <form id="bookForm">
+        <h3>Onlayn qeydiyyat</h3>
+        <p>1 dəqiqə çəkir.</p>
+        <div class="row2">
+          <label>Adınız<input name="ad" required placeholder="Adınız"></label>
+          <label>Telefon<input name="tel" type="tel" required placeholder="050 000 00 00"></label>
+        </div>
+        <label>Xidmət
+          <select name="xidmet">
+            <option>Zirkon dişlər (100 AZN)</option>
+            <option>Metal-keramika (80 AZN)</option>
+            <option>Diş daşı təmizlənməsi (40 AZN)</option>
+            <option>Hollywood smile / gülüş dizaynı</option>
+            <option>Estetik restavrasiya</option>
+            <option>Kanal müalicəsi</option>
+            <option>Breket</option>
+            <option>Kreditlə müalicə</option>
+            <option>Digər</option>
+          </select>
+        </label>
+        <label>Sizə uyğun vaxt<input name="vaxt" placeholder="Məs: Şənbə, günortadan sonra"></label>
+        <label>Qeyd (istəyə görə)<textarea name="qeyd" placeholder="Şikayətiniz və ya sualınız"></textarea></label>
+        <button class="btn btn-wa" type="submit"><svg><use href="#i-wa"/></svg>WhatsApp ilə göndər</button>
+      </form>
+    </div>
+    <div class="map reveal">
+      <iframe loading="lazy" title="Super Dent Klinikası xəritədə" src="https://maps.google.com/maps?q=Abbas%20Mirz%C9%99%20%C5%9E%C9%99rifzad%C9%99%2034%2C%20Bak%C4%B1&z=15&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Bəxtiyar Hüseynov · Super Dent Klinikası</span>
+    <span><a href="tel:+994703389858">070 338 98 58</a> · <a href="https://instagram.com/dr.bextiyarr" target="_blank" rel="noopener">@dr.bextiyarr</a></span>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="Salam, Dr. Bəxtiyar! Qəbula yazılmaq istəyirəm." href="#" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<div class="mbar">
+  <a class="btn btn-gold" href="tel:+994703389858"><svg><use href="#i-phone"/></svg>Zəng et</a>
+  <a class="btn btn-wa" data-wa="Salam, Dr. Bəxtiyar! Qəbula yazılmaq istəyirəm." href="#"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+</div>
+
+<script>
+const WA='994703389858';
+const waLink=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=waLink(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+
+document.getElementById('bookForm').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  const msg=`Salam, Dr. Bəxtiyar! Qəbula yazılmaq istəyirəm.\n\nAd: ${f.get('ad')}\nTelefon: ${f.get('tel')}\nXidmət: ${f.get('xidmet')}`+(f.get('vaxt')?`\nUyğun vaxt: ${f.get('vaxt')}`:'')+(f.get('qeyd')?`\nQeyd: ${f.get('qeyd')}`:'');
+  window.open(waLink(msg),'_blank');
+});
+
+const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>30),{passive:true});
+
+// before/after sliders
+document.querySelectorAll('.ba-stage').forEach(st=>{
+  const before=st.querySelector('.before'),h=st.querySelector('.ba-handle');
+  const set=x=>{const r=st.getBoundingClientRect();let p=Math.min(100,Math.max(0,(x-r.left)/r.width*100));before.style.clipPath=`inset(0 ${100-p}% 0 0)`;h.style.left=p+'%'};
+  let drag=false;
+  st.addEventListener('pointerdown',e=>{drag=true;st.setPointerCapture(e.pointerId);set(e.clientX)});
+  st.addEventListener('pointermove',e=>{if(drag)set(e.clientX)});
+  st.addEventListener('pointerup',()=>drag=false);
+  st.addEventListener('pointercancel',()=>drag=false);
+});
+
+// gallery filter
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));
+  document.querySelectorAll('.gal figure').forEach(f=>f.classList.toggle('hide',t.dataset.f!=='all'&&f.dataset.c!==t.dataset.f));
+}));
+
+// countdown to end of month
+function tick(){
+  const n=new Date(),end=new Date(n.getFullYear(),n.getMonth()+1,1);let d=Math.max(0,end-n)/1000;
+  const pad=v=>String(Math.floor(v)).padStart(2,'0');
+  document.getElementById('t-d').textContent=pad(d/86400);d%=86400;
+  document.getElementById('t-h').textContent=pad(d/3600);d%=3600;
+  document.getElementById('t-m').textContent=pad(d/60);
+  document.getElementById('t-s').textContent=pad(d%60);
+}
+tick();setInterval(tick,1000);
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
